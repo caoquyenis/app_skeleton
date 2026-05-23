@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My App</title>
+    <link rel="stylesheet" href="/static/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container py-4">
+
+      <!-- Header -->
+      <div class="d-flex align-items-center justify-content-between mb-3">
+        <div>
+          <h1 class="h3 mb-1">My App</h1>
+          <p class="text-muted mb-0 small">Short description of what this app does.</p>
+        </div>
+        <span class="badge bg-primary">v1.0.0</span>
+      </div>
+
+      <!-- Tabs -->
+      <ul class="nav nav-tabs mb-4" id="app-tabs">
+        <li class="nav-item">
+          <button class="nav-link active" data-tab="main">Main</button>
+        </li>
+        <!-- Add more tabs here -->
+      </ul>
+
+      <!-- Main pane -->
+      <div id="pane-main">
+        <div class="card shadow-sm mb-3">
+          <div class="card-body">
+
+            <label for="input-example" class="form-label fw-semibold">Input</label>
+            <div class="input-group">
+              <input
+                id="input-example"
+                type="text"
+                class="form-control"
+                placeholder="Enter a value…"
+                maxlength="120"
+              />
+              <button id="btn-submit" class="btn btn-primary">Submit</button>
+            </div>
+            <div id="error-main" class="form-text text-danger mt-1" style="display:none"></div>
+
+          </div>
+        </div>
+
+        <!-- Result card -->
+        <div id="result-card" class="card app-card-accent shadow-sm" style="display:none">
+          <div class="card-body">
+            <h6 class="text-primary fw-semibold mb-3">Result</h6>
+            <pre id="result-json" class="mb-0 small"></pre>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>

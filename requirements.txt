@@ -1,0 +1,15 @@
+# App-level dependencies for app_skeleton.
+# The runner environment already provides: psycopg2-binary, requests, flask.
+# List only packages NOT available in the runner that this app needs.
+# Install them into libs/ so they are self-contained in the app package:
+#
+#   pip install -r requirements.txt --target libs/
+#
+# Then inject at the top of main.py:
+#
+#   import sys, os
+#   sys.path.insert(0, os.path.join(os.path.dirname(__file__), "libs"))
+
+# Example — uncomment and add your extra dependencies:
+# pandas>=2.0.0
+# openpyxl>=3.1.0
